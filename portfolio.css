@@ -1,0 +1,325 @@
+body{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.page1{
+    background-color: aliceblue;
+    height: 400px;
+}
+.main{
+    border-bottom-style: solid;
+    border-color: rgb(189, 195, 201);
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.name-content{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.nav-content{
+    border: 40px 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 40%;
+}
+.submain{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    font-size: 1.1em;
+}
+.content{
+   /* border-style: solid;*/
+   padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    height: 250px;
+    width:60%
+}
+.quote{
+    color: blue;
+}
+.button{
+    color: white;
+    display: flex;
+    align-items: center;
+    background-color:rgb(19, 19, 206);
+    border-style: solid;
+    border-radius: 4px;
+    height: 30px;
+    border-color: rgb(19, 19, 206);
+}
+.content2{
+    padding: 40px;
+    flex-direction: column;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    height: 200px;
+    width:25%
+}
+.dev{
+    font-weight: bold;
+}
+.box{
+    
+    height: 150px;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    background-color:rgba(219, 222, 243, 0.759);
+}
+.devc{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+.page2{
+    background-color: white;
+}
+.bio{
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+.a{
+    display: flex;
+    justify-content: center;
+    font-size: 1.2em;
+    color: rgb(90, 97, 105);
+}
+.p3{
+    padding: 30px;
+    padding: 40px;
+}
+.bioc{
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    color: rgb(64, 71, 76);
+    
+}
+.page3{
+    background-color:aliceblue ;
+    height:400px;
+}
+.port{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+}
+.so{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.boxes{
+    display: flex;
+    flex-direction: row; 
+    gap: 20px;             
+    width: 100%;
+    max-width: 1200px;      
+    margin: 0 auto;         
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+.box1{
+   display: flex;
+    flex-direction: column;    
+    align-items: center;  
+    background-color: white;  
+    border: 1px solid #ccc; 
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+    width: 100%;
+}
+.protit{            
+    width: 100%;       
+    margin: 0 0 12px 0;
+    font-size: 20px ;
+    color: rgb(64, 71, 76);
+    display: flex;
+    justify-content: center;
+}
+.pcon {
+    width: 100%;             
+    margin: 0;
+    text-align: left;
+}
+
+.page4 {
+     background-color: white;
+    padding: 60px 20px;
+    box-sizing: border-box;
+}
+.skill {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.skill h2 {
+    font-size: 32px;
+    margin: 0 0 10px 0;
+    color: rgb(33, 37, 41);
+}
+
+.skillsub {
+    font-size: 16px;
+    color: rgb(108, 117, 125);
+    margin: 0;
+}
+.skillbox {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.skcard, .langbox {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    padding: 30px;
+    width: 50%; 
+    box-sizing: border-box;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.01);
+}
+
+.skcard h3, .langbox h3 {
+    font-size: 22px;
+    margin: 0 0 20px 0;
+    color: rgb(43, 48, 53);
+}
+.skilgrp {
+    margin-bottom: 25px;
+}
+
+.skilgrp h4 {
+    font-size: 16px;
+    margin: 0 0 12px 0;
+    color: rgb(3, 122, 227);
+}
+.tag-con {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;       
+    gap: 10px;
+}
+.skilltag {
+    background-color: #f1f5f9;
+    color: #334155;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.landes {
+    font-size: 15px;
+    color: rgb(108, 117, 125);
+    margin: 0 0 20px 0;
+    line-height: 1.5;
+}
+.labox {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+.labox:last-child {
+    border-bottom: none; 
+}
+.labox strong {
+    font-size: 16px;
+    color: #1e293b;
+}
+.et {
+    font-size: 14px;
+    color: rgb(108, 117, 125);
+    display: flex;
+    justify-content: flex-start;
+}
+
+
+.page5 {
+    background-color: aliceblue; 
+    padding: 60px 20px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    box-sizing: border-box;
+    
+}
+.contact-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.contact-header h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #111;
+    margin: 0 0 10px 0;
+}
+
+.contact-sub {
+    font-size: 15px;
+    color: #666;
+    margin: 0;
+}
+
+.contact-card-box {
+    background-color: white;
+    border-radius: 12px;
+    padding: 40px 60px;
+    width: 100%;
+    max-width: 650px; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    gap: 15px; 
+}
+
+.contact-info p {
+    font-size: 16px;
+    color: #333;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.contact-info strong {
+    color: #000;
+    font-weight: 600;
+}
+.portfolio-footer {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid #eef0f2;
+    padding-top: 20px;
+    margin-top: auto; 
+}
+.portfolio-footer p {
+    font-size: 13px;
+    color: #777;
+    margin: 0;
+}
